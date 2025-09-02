@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ThinkPad\\OneDrive\\Desktop\\ItStep\\ADO.NET\\EF_CodeFirst_RelationsTask1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ThinkPad\\OneDrive\\Desktop\\ItStep\\ADO.NET\\EF_CodeFirst_RelationsTask1\\EF_CodeFirst_RelationsTask1\\Migrations\\20250902130932_Init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:EF_CodeFirst_RelationsTask1\\Migrations\\20250902130932_Init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EE00750-C46A-49D5-8FEB-046DF674C761}|EF_CodeFirst_RelationsTask1\\EF_CodeFirst_RelationsTask1.csproj|c:\\users\\thinkpad\\onedrive\\desktop\\itstep\\ado.net\\ef_codefirst_relationstask1\\ef_codefirst_relationstask1\\models\\operation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EE00750-C46A-49D5-8FEB-046DF674C761}|EF_CodeFirst_RelationsTask1\\EF_CodeFirst_RelationsTask1.csproj|solutionrelative:ef_codefirst_relationstask1\\models\\operation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20250902130932_Init.cs",
+              "DocumentMoniker": "C:\\Users\\ThinkPad\\OneDrive\\Desktop\\ItStep\\ADO.NET\\EF_CodeFirst_RelationsTask1\\EF_CodeFirst_RelationsTask1\\Migrations\\20250902130932_Init.cs",
+              "RelativeDocumentMoniker": "EF_CodeFirst_RelationsTask1\\Migrations\\20250902130932_Init.cs",
+              "ToolTip": "C:\\Users\\ThinkPad\\OneDrive\\Desktop\\ItStep\\ADO.NET\\EF_CodeFirst_RelationsTask1\\EF_CodeFirst_RelationsTask1\\Migrations\\20250902130932_Init.cs",
+              "RelativeToolTip": "EF_CodeFirst_RelationsTask1\\Migrations\\20250902130932_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T13:09:33.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Operation.cs",
+              "DocumentMoniker": "C:\\Users\\ThinkPad\\OneDrive\\Desktop\\ItStep\\ADO.NET\\EF_CodeFirst_RelationsTask1\\EF_CodeFirst_RelationsTask1\\Models\\Operation.cs",
+              "RelativeDocumentMoniker": "EF_CodeFirst_RelationsTask1\\Models\\Operation.cs",
+              "ToolTip": "C:\\Users\\ThinkPad\\OneDrive\\Desktop\\ItStep\\ADO.NET\\EF_CodeFirst_RelationsTask1\\EF_CodeFirst_RelationsTask1\\Models\\Operation.cs",
+              "RelativeToolTip": "EF_CodeFirst_RelationsTask1\\Models\\Operation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T13:09:02.604Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
